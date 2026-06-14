@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "epress": "^0.0.1-security",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0"
+  }
+}
